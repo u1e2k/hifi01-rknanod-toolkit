@@ -1,0 +1,1364 @@
+{
+  "schema": "hifi01-sram-coexistence-v1",
+  "source_fw": "backups/hifi01_fw_full52mb.bin",
+  "overlay_table": {
+    "header_off": "0x00000200",
+    "table_off": "0x00000208",
+    "stride": 32,
+    "base_va": "0x03050000",
+    "mod_count": 81,
+    "base_adj": "0x0304fe00"
+  },
+  "bank_summary": {
+    "core1_active_count": 48,
+    "core2_decoder_count": 10,
+    "rom_table_count": 7,
+    "empty_count": 16,
+    "core1_max_code_end": "0x0309f338",
+    "core1_max_data_bss_end": "0x0305492c",
+    "core2_max_end": "0x0102d160"
+  },
+  "code_slot_groups": {
+    "0x0307cfe8": [
+      1,
+      5,
+      6,
+      10,
+      16,
+      20,
+      21,
+      22,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      80
+    ],
+    "0x0307cb38": [
+      4
+    ],
+    "0x0307d49c": [
+      7,
+      36,
+      38
+    ],
+    "0x0307db78": [
+      8
+    ],
+    "0x0307f340": [
+      9
+    ],
+    "0x0307e318": [
+      11
+    ],
+    "0x0307fa24": [
+      17,
+      60
+    ],
+    "0x03084bac": [
+      18,
+      19
+    ],
+    "0x0307ec10": [
+      23,
+      24,
+      25
+    ],
+    "0x030874dc": [
+      32
+    ],
+    "0x0308ae44": [
+      33,
+      35
+    ],
+    "0x0307df48": [
+      37
+    ],
+    "0x0308b720": [
+      39,
+      40,
+      41,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56
+    ],
+    "0x03093b30": [
+      57
+    ],
+    "0x03094a10": [
+      59
+    ]
+  },
+  "tasks": [
+    {
+      "task_id": 0,
+      "data_ptr": "0x030231f8",
+      "mod_id": 20,
+      "mod_name": "MainMenu"
+    },
+    {
+      "task_id": 1,
+      "data_ptr": "0x03023228",
+      "mod_id": 21,
+      "mod_name": "mod_record"
+    },
+    {
+      "task_id": 2,
+      "data_ptr": "0x03023210",
+      "mod_id": 22,
+      "mod_name": "mod_record"
+    },
+    {
+      "task_id": 3,
+      "data_ptr": "0x030231f8",
+      "mod_id": 26,
+      "mod_name": "MusicLrc"
+    },
+    {
+      "task_id": 4,
+      "data_ptr": "0x00000000",
+      "mod_id": 12,
+      "mod_name": "empty"
+    },
+    {
+      "task_id": 5,
+      "data_ptr": "0x03023244",
+      "mod_id": 27,
+      "mod_name": "mod_record"
+    },
+    {
+      "task_id": 6,
+      "data_ptr": "0x030231f8",
+      "mod_id": 16,
+      "mod_name": "PicWin"
+    },
+    {
+      "task_id": 7,
+      "data_ptr": "0x030231f8",
+      "mod_id": 28,
+      "mod_name": "RecordWin"
+    },
+    {
+      "task_id": 8,
+      "data_ptr": "0x03023214",
+      "mod_id": 29,
+      "mod_name": "overlay_29"
+    },
+    {
+      "task_id": 9,
+      "data_ptr": "0x03023224",
+      "mod_id": 30,
+      "mod_name": "BrowserUI"
+    },
+    {
+      "task_id": 10,
+      "data_ptr": "0x030231f8",
+      "mod_id": 31,
+      "mod_name": "SetCommon"
+    },
+    {
+      "task_id": 11,
+      "data_ptr": "0x03033688",
+      "mod_id": 9,
+      "mod_name": "FunUSB"
+    },
+    {
+      "task_id": 12,
+      "data_ptr": "0x030231f8",
+      "mod_id": 6,
+      "mod_name": "overlay_06"
+    },
+    {
+      "task_id": 13,
+      "data_ptr": "0x030231f8",
+      "mod_id": 5,
+      "mod_name": "MDBBuildWin"
+    },
+    {
+      "task_id": 14,
+      "data_ptr": "0x03023208",
+      "mod_id": 80,
+      "mod_name": "overlay_80"
+    }
+  ],
+  "mode_sets": {
+    "boot": {
+      "label": "起動・FWチェック",
+      "task_id": null,
+      "core1_mods": [
+        0,
+        1
+      ],
+      "core2_mods": [],
+      "notes": "Mod 01 (LcdImage / FW1-FW2検証) が完了後にタスク遷移",
+      "core1_code_bytes": 185132,
+      "core1_code_max": "0x0307e79c",
+      "core1_data_bss_bytes": 127565,
+      "core1_data_bss_max": "0x03023253",
+      "core2_total_bytes": 0,
+      "core2_max": null,
+      "core1_code_gaps": [
+        {
+          "start": "0x0307bb78",
+          "end": "0x0307cfe8",
+          "size": 5232
+        },
+        {
+          "start": "0x0307e79c",
+          "end": "0x030a0000",
+          "size": 137316
+        }
+      ],
+      "conflicts": []
+    },
+    "main_menu": {
+      "label": "ホーム画面 (MainMenu)",
+      "task_id": 0,
+      "core1_mods": [
+        0,
+        20
+      ],
+      "core2_mods": [],
+      "notes": "task[0] -> Mod 20 (0x0307cfe8)",
+      "core1_code_bytes": 182024,
+      "core1_code_max": "0x0307db78",
+      "core1_data_bss_bytes": 127556,
+      "core1_data_bss_max": "0x0302324a",
+      "core2_total_bytes": 0,
+      "core2_max": null,
+      "core1_code_gaps": [
+        {
+          "start": "0x0307bb78",
+          "end": "0x0307cfe8",
+          "size": 5232
+        },
+        {
+          "start": "0x0307db78",
+          "end": "0x030a0000",
+          "size": 140424
+        }
+      ],
+      "conflicts": []
+    },
+    "music_mp3": {
+      "label": "音楽再生 (MP3)",
+      "task_id": 3,
+      "core1_mods": [
+        0,
+        26,
+        32,
+        40
+      ],
+      "core2_mods": [
+        70
+      ],
+      "notes": "task[3] -> Mod 26 + Mod 32 AudioControl + Mod 40 pMP3 + Core 2 Mod 70 mp3_decinternal",
+      "core1_code_bytes": 204840,
+      "core1_code_max": "0x0308bae0",
+      "core1_data_bss_bytes": 209163,
+      "core1_data_bss_max": "0x030480f8",
+      "core2_total_bytes": 87308,
+      "core2_max": "0x0102c648",
+      "core1_code_gaps": [
+        {
+          "start": "0x0307bb78",
+          "end": "0x0307cfe8",
+          "size": 5232
+        },
+        {
+          "start": "0x0307f770",
+          "end": "0x030874dc",
+          "size": 32108
+        },
+        {
+          "start": "0x0308ae44",
+          "end": "0x0308b720",
+          "size": 2268
+        },
+        {
+          "start": "0x0308bae0",
+          "end": "0x030a0000",
+          "size": 83232
+        }
+      ],
+      "conflicts": []
+    },
+    "music_flac": {
+      "label": "音楽再生 (FLAC)",
+      "task_id": 3,
+      "core1_mods": [
+        0,
+        26,
+        32,
+        52
+      ],
+      "core2_mods": [
+        75
+      ],
+      "notes": "task[3] -> Mod 26 + Mod 32 AudioControl + Mod 52 p_hifi_flac + Core 2 Mod 75 hifi_flacdec",
+      "core1_code_bytes": 204848,
+      "core1_code_max": "0x0308bae8",
+      "core1_data_bss_bytes": 209175,
+      "core1_data_bss_max": "0x0304a934",
+      "core2_total_bytes": 32628,
+      "core2_max": "0x010224a8",
+      "core1_code_gaps": [
+        {
+          "start": "0x0307bb78",
+          "end": "0x0307cfe8",
+          "size": 5232
+        },
+        {
+          "start": "0x0307f770",
+          "end": "0x030874dc",
+          "size": 32108
+        },
+        {
+          "start": "0x0308ae44",
+          "end": "0x0308b720",
+          "size": 2268
+        },
+        {
+          "start": "0x0308bae8",
+          "end": "0x030a0000",
+          "size": 83224
+        }
+      ],
+      "conflicts": []
+    },
+    "music_ape": {
+      "label": "音楽再生 (APE)",
+      "task_id": 3,
+      "core1_mods": [
+        0,
+        26,
+        32,
+        54
+      ],
+      "core2_mods": [
+        76
+      ],
+      "notes": "task[3] -> Mod 26 + Mod 32 + Mod 54 p_hifi_Ape + Core 2 Mod 76 (推定)",
+      "core1_code_bytes": 205048,
+      "core1_code_max": "0x0308bbb0",
+      "core1_data_bss_bytes": 209313,
+      "core1_data_bss_max": "0x0304a9c0",
+      "core2_total_bytes": 38180,
+      "core2_max": "0x010223a4",
+      "core1_code_gaps": [
+        {
+          "start": "0x0307bb78",
+          "end": "0x0307cfe8",
+          "size": 5232
+        },
+        {
+          "start": "0x0307f770",
+          "end": "0x030874dc",
+          "size": 32108
+        },
+        {
+          "start": "0x0308ae44",
+          "end": "0x0308b720",
+          "size": 2268
+        },
+        {
+          "start": "0x0308bbb0",
+          "end": "0x030a0000",
+          "size": 83024
+        }
+      ],
+      "conflicts": []
+    },
+    "music_with_dsp_eq": {
+      "label": "音楽再生 + EQ (AudioControl + Mod 33)",
+      "task_id": 3,
+      "core1_mods": [
+        0,
+        26,
+        32,
+        33,
+        52
+      ],
+      "core2_mods": [
+        75
+      ],
+      "notes": "Mod 32 が 0x03087f40 で Mod 33 を追加ロード",
+      "core1_code_bytes": 207116,
+      "core1_code_max": "0x0308bae8",
+      "core1_data_bss_bytes": 209175,
+      "core1_data_bss_max": "0x0304a934",
+      "core2_total_bytes": 32628,
+      "core2_max": "0x010224a8",
+      "core1_code_gaps": [
+        {
+          "start": "0x0307bb78",
+          "end": "0x0307cfe8",
+          "size": 5232
+        },
+        {
+          "start": "0x0307f770",
+          "end": "0x030874dc",
+          "size": 32108
+        },
+        {
+          "start": "0x0308bae8",
+          "end": "0x030a0000",
+          "size": 83224
+        }
+      ],
+      "conflicts": []
+    },
+    "library_build": {
+      "label": "メディアライブラリ構築 (MDBBuildWin + Mod 38)",
+      "task_id": 13,
+      "core1_mods": [
+        0,
+        5,
+        38
+      ],
+      "core2_mods": [],
+      "notes": "task[13] -> Mod 05 が Mod 38 (0x0307d49c..0x0309f338) をロード。0x03080000 と衝突する真因",
+      "core1_code_bytes": 319176,
+      "core1_code_max": "0x0309f338",
+      "core1_data_bss_bytes": 276278,
+      "core1_data_bss_max": "0x0304773c",
+      "core2_total_bytes": 0,
+      "core2_max": null,
+      "core1_code_gaps": [
+        {
+          "start": "0x0307bb78",
+          "end": "0x0307cfe8",
+          "size": 5232
+        },
+        {
+          "start": "0x0309f338",
+          "end": "0x030a0000",
+          "size": 3272
+        }
+      ],
+      "conflicts": []
+    },
+    "library_cue_scan": {
+      "label": "ライブラリ構築 (CUE / 拡張子スキャン)",
+      "task_id": 13,
+      "core1_mods": [
+        0,
+        5,
+        36,
+        37
+      ],
+      "core2_mods": [],
+      "notes": "Mod 05 が Mod 37 をロードし、Mod 37 が Mod 36 (mod_cue) をロード",
+      "core1_code_bytes": 186184,
+      "core1_code_max": "0x0307ebb8",
+      "core1_data_bss_bytes": 230966,
+      "core1_data_bss_max": "0x0303c63c",
+      "core2_total_bytes": 0,
+      "core2_max": null,
+      "core1_code_gaps": [
+        {
+          "start": "0x0307bb78",
+          "end": "0x0307cfe8",
+          "size": 5232
+        },
+        {
+          "start": "0x0307ebb8",
+          "end": "0x030a0000",
+          "size": 136264
+        }
+      ],
+      "conflicts": []
+    },
+    "usb_msc": {
+      "label": "USB 接続中 (FunUSB + USBControl + mod_usb)",
+      "task_id": 11,
+      "core1_mods": [
+        0,
+        9,
+        10,
+        11
+      ],
+      "core2_mods": [],
+      "notes": "task[11] -> Mod 09 が Mod 10 をロード、Mod 10 が Mod 11 をロード",
+      "core1_code_bytes": 188808,
+      "core1_code_max": "0x0307f5f8",
+      "core1_data_bss_bytes": 194209,
+      "core1_data_bss_max": "0x030336ad",
+      "core2_total_bytes": 0,
+      "core2_max": null,
+      "core1_code_gaps": [
+        {
+          "start": "0x0307bb78",
+          "end": "0x0307cfe8",
+          "size": 5232
+        },
+        {
+          "start": "0x0307f5f8",
+          "end": "0x030a0000",
+          "size": 133640
+        }
+      ],
+      "conflicts": []
+    },
+    "settings": {
+      "label": "設定 (SetCommon)",
+      "task_id": 10,
+      "core1_mods": [
+        0,
+        31
+      ],
+      "core2_mods": [],
+      "notes": "task[10] -> Mod 31 (0x0307cfe8)",
+      "core1_code_bytes": 189876,
+      "core1_code_max": "0x0307fa24",
+      "core1_data_bss_bytes": 128065,
+      "core1_data_bss_max": "0x03023447",
+      "core2_total_bytes": 0,
+      "core2_max": null,
+      "core1_code_gaps": [
+        {
+          "start": "0x0307bb78",
+          "end": "0x0307cfe8",
+          "size": 5232
+        },
+        {
+          "start": "0x0307fa24",
+          "end": "0x030a0000",
+          "size": 132572
+        }
+      ],
+      "conflicts": []
+    },
+    "browser": {
+      "label": "ファイルブラウザ (BrowserUI)",
+      "task_id": 9,
+      "core1_mods": [
+        0,
+        30
+      ],
+      "core2_mods": [],
+      "notes": "task[9] -> Mod 30 (0x0307cfe8)",
+      "core1_code_bytes": 187496,
+      "core1_code_max": "0x0307f0d8",
+      "core1_data_bss_bytes": 129546,
+      "core1_data_bss_max": "0x03023a10",
+      "core2_total_bytes": 0,
+      "core2_max": null,
+      "core1_code_gaps": [
+        {
+          "start": "0x0307bb78",
+          "end": "0x0307cfe8",
+          "size": 5232
+        },
+        {
+          "start": "0x0307f0d8",
+          "end": "0x030a0000",
+          "size": 134952
+        }
+      ],
+      "conflicts": []
+    },
+    "pic_viewer": {
+      "label": "画像表示 (PicWin + Thumbnail_Read_Task)",
+      "task_id": 6,
+      "core1_mods": [
+        0,
+        16,
+        17
+      ],
+      "core2_mods": [],
+      "notes": "task[6] -> Mod 16 が Mod 17 (0x0307fa24) をロード",
+      "core1_code_bytes": 202833,
+      "core1_code_max": "0x03084ba9",
+      "core1_data_bss_bytes": 133024,
+      "core1_data_bss_max": "0x03025b79",
+      "core2_total_bytes": 0,
+      "core2_max": null,
+      "core1_code_gaps": [
+        {
+          "start": "0x0307bb78",
+          "end": "0x0307cfe8",
+          "size": 5232
+        },
+        {
+          "start": "0x0307db3c",
+          "end": "0x0307fa24",
+          "size": 7912
+        },
+        {
+          "start": "0x03084ba9",
+          "end": "0x030a0000",
+          "size": 111703
+        }
+      ],
+      "conflicts": []
+    },
+    "record": {
+      "label": "録音 (RecordWin + RecordControl)",
+      "task_id": 7,
+      "core1_mods": [
+        0,
+        28,
+        60
+      ],
+      "core2_mods": [],
+      "notes": "task[7] -> Mod 28 が Mod 60 (0x0307fa24) をロード",
+      "core1_code_bytes": 266948,
+      "core1_code_max": "0x03093b30",
+      "core1_data_bss_bytes": 143233,
+      "core1_data_bss_max": "0x030284e8",
+      "core2_total_bytes": 0,
+      "core2_max": null,
+      "core1_code_gaps": [
+        {
+          "start": "0x0307bb78",
+          "end": "0x0307cfe8",
+          "size": 5232
+        },
+        {
+          "start": "0x0307e628",
+          "end": "0x0307fa24",
+          "size": 5116
+        },
+        {
+          "start": "0x03093b30",
+          "end": "0x030a0000",
+          "size": 50384
+        }
+      ],
+      "conflicts": []
+    },
+    "fm_radio": {
+      "label": "FM ラジオ (mod_record/FM UI + FmControl)",
+      "task_id": 5,
+      "core1_mods": [
+        0,
+        27,
+        57
+      ],
+      "core2_mods": [],
+      "notes": "task[5] -> Mod 27 が Mod 57 FmControl (0x03093b30) をロード",
+      "core1_code_bytes": 190716,
+      "core1_code_max": "0x03094a10",
+      "core1_data_bss_bytes": 153095,
+      "core1_data_bss_max": "0x0303bab2",
+      "core2_total_bytes": 0,
+      "core2_max": null,
+      "core1_code_gaps": [
+        {
+          "start": "0x0307bb78",
+          "end": "0x0307cfe8",
+          "size": 5232
+        },
+        {
+          "start": "0x0307ee8c",
+          "end": "0x03093b30",
+          "size": 85156
+        },
+        {
+          "start": "0x03094a10",
+          "end": "0x030a0000",
+          "size": 46576
+        }
+      ],
+      "conflicts": []
+    }
+  },
+  "global_gap_audit": {
+    "0x0307bb78_0x0307cb37_literal_refs": {
+      "0x0307c0d4": [
+        "0x03055a84",
+        "0x03059e78",
+        "0x0305a2b8",
+        "0x0305a404",
+        "0x0305a4d8",
+        "0x0305b360",
+        "0x0305c428",
+        "0x0305c868",
+        "0x0305d170",
+        "0x03063ff8",
+        "0x03066b70"
+      ],
+      "0x0307bd84": [
+        "0x03058a38",
+        "0x0305a2cc",
+        "0x0305b874",
+        "0x0305c880",
+        "0x0305ca84"
+      ],
+      "0x0307bd88": [
+        "0x03058a3c",
+        "0x03058e78",
+        "0x03059310",
+        "0x030593ac",
+        "0x03059730",
+        "0x03059a6c",
+        "0x0305a2c0",
+        "0x0305a410",
+        "0x0305aac0",
+        "0x0305b88c",
+        "0x0305bc9c",
+        "0x0305c018",
+        "0x0305c43c",
+        "0x0305c864",
+        "0x0305ca88"
+      ],
+      "0x0307bd80": [
+        "0x03058a44",
+        "0x03058e80",
+        "0x030592a4",
+        "0x030593a8",
+        "0x0305972c",
+        "0x0305b87c",
+        "0x0305bc98",
+        "0x0305c878",
+        "0x0306649c"
+      ],
+      "0x0307bb78": [
+        "0x03058a48",
+        "0x03059e70",
+        "0x0305b364",
+        "0x0305b86c",
+        "0x0305c028",
+        "0x0305c440"
+      ],
+      "0x0307bd83": [
+        "0x03058a4c",
+        "0x0305b884"
+      ],
+      "0x0307bdb0": [
+        "0x03059724",
+        "0x03059e74",
+        "0x0305bc90"
+      ],
+      "0x0307bdb4": [
+        "0x03059728",
+        "0x0305bc94"
+      ],
+      "0x0307bd82": [
+        "0x03059734",
+        "0x0305a2c4",
+        "0x0305a40c",
+        "0x0305bca0"
+      ],
+      "0x0307bfb4": [
+        "0x03059738",
+        "0x03059e7c"
+      ],
+      "0x0307bd81": [
+        "0x0305973c",
+        "0x0305a2c8",
+        "0x0305a408",
+        "0x0305b880",
+        "0x0305bca8",
+        "0x0305c01c"
+      ],
+      "0x0307c0d0": [
+        "0x03059a70",
+        "0x0305a904",
+        "0x0305aabc",
+        "0x0305b528"
+      ],
+      "0x0307c338": [
+        "0x0305a4dc"
+      ],
+      "0x0307bfc0": [
+        "0x0305a8f4",
+        "0x0305aab8",
+        "0x0305af2c",
+        "0x0305b52c"
+      ],
+      "0x0307bfc8": [
+        "0x0305a918",
+        "0x0305aac4",
+        "0x0305b530"
+      ],
+      "0x0307c234": [
+        "0x0305a91c"
+      ]
+    },
+    "0x0309f338_0x030a0000_literal_refs": {
+      "0x0309fff0": [
+        "0x0305489c"
+      ]
+    },
+    "mod38_collides_0x03080000": true,
+    "mod38_collides_0x0309f400": false,
+    "candidate_0x0309f400_1800b_conflicts_all_81": [],
+    "mod34_note": "Mod 34 (0x030480f8..0x0305492c, 51,252 B) is referenced by Mod 35 (31-band EQ filter coefficients) and crosses 0x03050000 in header metadata."
+  },
+  "key_functions": {
+    "TaskSwitch": "0x03065c92",
+    "ModuleOverlayLoad": "0x030660a0",
+    "ModuleOverlayLoad_body": "0x03065f9a",
+    "MDRead": "0x030660fa",
+    "SDM_Read": "0x0305d5ae",
+    "gate_clk": "0x03053106"
+  },
+  "task_switch_caller_count": 90,
+  "module_load_caller_count": 79,
+  "module_load_callers": [
+    {
+      "mod_index": 0,
+      "mod_name": "kernel_resident",
+      "site": "0x0306176e",
+      "r0": null,
+      "r1": 7
+    },
+    {
+      "mod_index": 0,
+      "mod_name": "kernel_resident",
+      "site": "0x03065c7e",
+      "r0": null,
+      "r1": 7
+    },
+    {
+      "mod_index": 0,
+      "mod_name": "kernel_resident",
+      "site": "0x03066ede",
+      "r0": 57,
+      "r1": 7
+    },
+    {
+      "mod_index": 0,
+      "mod_name": "kernel_resident",
+      "site": "0x03066eee",
+      "r0": null,
+      "r1": 7
+    },
+    {
+      "mod_index": 0,
+      "mod_name": "kernel_resident",
+      "site": "0x0306aaf0",
+      "r0": 2,
+      "r1": 7
+    },
+    {
+      "mod_index": 0,
+      "mod_name": "kernel_resident",
+      "site": "0x0306ac1e",
+      "r0": 50,
+      "r1": 7
+    },
+    {
+      "mod_index": 1,
+      "mod_name": "LcdImage",
+      "site": "0x0307d6fc",
+      "r0": null,
+      "r1": 7
+    },
+    {
+      "mod_index": 1,
+      "mod_name": "LcdImage",
+      "site": "0x0307e252",
+      "r0": 2,
+      "r1": 7
+    },
+    {
+      "mod_index": 5,
+      "mod_name": "MDBBuildWin",
+      "site": "0x0307d082",
+      "r0": 37,
+      "r1": 7
+    },
+    {
+      "mod_index": 5,
+      "mod_name": "MDBBuildWin",
+      "site": "0x0307d098",
+      "r0": 38,
+      "r1": 7
+    },
+    {
+      "mod_index": 5,
+      "mod_name": "MDBBuildWin",
+      "site": "0x0307d0be",
+      "r0": null,
+      "r1": null
+    },
+    {
+      "mod_index": 5,
+      "mod_name": "MDBBuildWin",
+      "site": "0x0307d280",
+      "r0": null,
+      "r1": 7
+    },
+    {
+      "mod_index": 9,
+      "mod_name": "FunUSB",
+      "site": "0x0307f366",
+      "r0": 10,
+      "r1": 7
+    },
+    {
+      "mod_index": 10,
+      "mod_name": "USBControl",
+      "site": "0x0307d09e",
+      "r0": 11,
+      "r1": 7
+    },
+    {
+      "mod_index": 10,
+      "mod_name": "USBControl",
+      "site": "0x0307d0a6",
+      "r0": 2,
+      "r1": 7
+    },
+    {
+      "mod_index": 16,
+      "mod_name": "PicWin",
+      "site": "0x0307d000",
+      "r0": 17,
+      "r1": 7
+    },
+    {
+      "mod_index": 17,
+      "mod_name": "Thumbnail_Read_Task",
+      "site": "0x0307fb50",
+      "r0": 19,
+      "r1": 7
+    },
+    {
+      "mod_index": 17,
+      "mod_name": "Thumbnail_Read_Task",
+      "site": "0x0307fcd6",
+      "r0": null,
+      "r1": null
+    },
+    {
+      "mod_index": 17,
+      "mod_name": "Thumbnail_Read_Task",
+      "site": "0x030825f4",
+      "r0": 18,
+      "r1": 7
+    },
+    {
+      "mod_index": 20,
+      "mod_name": "MainMenu",
+      "site": "0x0307d0da",
+      "r0": 8,
+      "r1": 7
+    },
+    {
+      "mod_index": 20,
+      "mod_name": "MainMenu",
+      "site": "0x0307d104",
+      "r0": 8,
+      "r1": 7
+    },
+    {
+      "mod_index": 22,
+      "mod_name": "mod_record",
+      "site": "0x0307d1b2",
+      "r0": 2,
+      "r1": 7
+    },
+    {
+      "mod_index": 22,
+      "mod_name": "mod_record",
+      "site": "0x0307dfee",
+      "r0": 23,
+      "r1": 7
+    },
+    {
+      "mod_index": 22,
+      "mod_name": "mod_record",
+      "site": "0x0307e298",
+      "r0": 25,
+      "r1": 7
+    },
+    {
+      "mod_index": 22,
+      "mod_name": "mod_record",
+      "site": "0x0307e2ba",
+      "r0": 24,
+      "r1": 7
+    },
+    {
+      "mod_index": 22,
+      "mod_name": "mod_record",
+      "site": "0x0307e54a",
+      "r0": 23,
+      "r1": 7
+    },
+    {
+      "mod_index": 24,
+      "mod_name": "overlay_24",
+      "site": "0x0307efc6",
+      "r0": 39,
+      "r1": 7
+    },
+    {
+      "mod_index": 24,
+      "mod_name": "overlay_24",
+      "site": "0x0307f014",
+      "r0": 2,
+      "r1": 7
+    },
+    {
+      "mod_index": 24,
+      "mod_name": "overlay_24",
+      "site": "0x0307f060",
+      "r0": 2,
+      "r1": 7
+    },
+    {
+      "mod_index": 24,
+      "mod_name": "overlay_24",
+      "site": "0x0307f0b0",
+      "r0": 2,
+      "r1": 7
+    },
+    {
+      "mod_index": 24,
+      "mod_name": "overlay_24",
+      "site": "0x0307f206",
+      "r0": 2,
+      "r1": 7
+    },
+    {
+      "mod_index": 24,
+      "mod_name": "overlay_24",
+      "site": "0x0307f244",
+      "r0": 2,
+      "r1": 7
+    },
+    {
+      "mod_index": 24,
+      "mod_name": "overlay_24",
+      "site": "0x0307f282",
+      "r0": 2,
+      "r1": 7
+    },
+    {
+      "mod_index": 24,
+      "mod_name": "overlay_24",
+      "site": "0x0307f298",
+      "r0": 2,
+      "r1": 7
+    },
+    {
+      "mod_index": 25,
+      "mod_name": "overlay_25",
+      "site": "0x0307ef94",
+      "r0": 39,
+      "r1": 7
+    },
+    {
+      "mod_index": 25,
+      "mod_name": "overlay_25",
+      "site": "0x0307efe6",
+      "r0": 2,
+      "r1": 7
+    },
+    {
+      "mod_index": 25,
+      "mod_name": "overlay_25",
+      "site": "0x0307f0ae",
+      "r0": 2,
+      "r1": 7
+    },
+    {
+      "mod_index": 26,
+      "mod_name": "MusicLrc",
+      "site": "0x0307d1aa",
+      "r0": 32,
+      "r1": 7
+    },
+    {
+      "mod_index": 27,
+      "mod_name": "mod_record",
+      "site": "0x0307df26",
+      "r0": 57,
+      "r1": 7
+    },
+    {
+      "mod_index": 28,
+      "mod_name": "RecordWin",
+      "site": "0x0307d2da",
+      "r0": 60,
+      "r1": 7
+    },
+    {
+      "mod_index": 29,
+      "mod_name": "overlay_29",
+      "site": "0x0307d0d0",
+      "r0": 2,
+      "r1": 7
+    },
+    {
+      "mod_index": 29,
+      "mod_name": "overlay_29",
+      "site": "0x0307d110",
+      "r0": 2,
+      "r1": 7
+    },
+    {
+      "mod_index": 29,
+      "mod_name": "overlay_29",
+      "site": "0x0307d268",
+      "r0": 2,
+      "r1": 7
+    },
+    {
+      "mod_index": 29,
+      "mod_name": "overlay_29",
+      "site": "0x0307dc56",
+      "r0": 2,
+      "r1": 7
+    },
+    {
+      "mod_index": 30,
+      "mod_name": "BrowserUI",
+      "site": "0x0307d75e",
+      "r0": 2,
+      "r1": 7
+    },
+    {
+      "mod_index": 32,
+      "mod_name": "AudioControl",
+      "site": "0x030878ce",
+      "r0": null,
+      "r1": null
+    },
+    {
+      "mod_index": 32,
+      "mod_name": "AudioControl",
+      "site": "0x03087b02",
+      "r0": 41,
+      "r1": 7
+    },
+    {
+      "mod_index": 32,
+      "mod_name": "AudioControl",
+      "site": "0x03087b0a",
+      "r0": 42,
+      "r1": 7
+    },
+    {
+      "mod_index": 32,
+      "mod_name": "AudioControl",
+      "site": "0x03087b5e",
+      "r0": 50,
+      "r1": 7
+    },
+    {
+      "mod_index": 32,
+      "mod_name": "AudioControl",
+      "site": "0x03087bb2",
+      "r0": 49,
+      "r1": 7
+    },
+    {
+      "mod_index": 32,
+      "mod_name": "AudioControl",
+      "site": "0x03087c32",
+      "r0": 51,
+      "r1": 7
+    },
+    {
+      "mod_index": 32,
+      "mod_name": "AudioControl",
+      "site": "0x03087c86",
+      "r0": 54,
+      "r1": 7
+    },
+    {
+      "mod_index": 32,
+      "mod_name": "AudioControl",
+      "site": "0x03087cda",
+      "r0": 52,
+      "r1": 7
+    },
+    {
+      "mod_index": 32,
+      "mod_name": "AudioControl",
+      "site": "0x03087d2e",
+      "r0": 53,
+      "r1": 7
+    },
+    {
+      "mod_index": 32,
+      "mod_name": "AudioControl",
+      "site": "0x03087dae",
+      "r0": 55,
+      "r1": 7
+    },
+    {
+      "mod_index": 32,
+      "mod_name": "AudioControl",
+      "site": "0x03087e18",
+      "r0": 56,
+      "r1": 7
+    },
+    {
+      "mod_index": 32,
+      "mod_name": "AudioControl",
+      "site": "0x03087f40",
+      "r0": 33,
+      "r1": 7
+    },
+    {
+      "mod_index": 32,
+      "mod_name": "AudioControl",
+      "site": "0x0308904c",
+      "r0": 33,
+      "r1": 7
+    },
+    {
+      "mod_index": 32,
+      "mod_name": "AudioControl",
+      "site": "0x0308a44e",
+      "r0": 35,
+      "r1": 7
+    },
+    {
+      "mod_index": 32,
+      "mod_name": "AudioControl",
+      "site": "0x0308a4cc",
+      "r0": 35,
+      "r1": 7
+    },
+    {
+      "mod_index": 37,
+      "mod_name": "mod_dsf",
+      "site": "0x0307e1d6",
+      "r0": 36,
+      "r1": 7
+    },
+    {
+      "mod_index": 37,
+      "mod_name": "mod_dsf",
+      "site": "0x0307e1de",
+      "r0": 2,
+      "r1": 7
+    },
+    {
+      "mod_index": 37,
+      "mod_name": "mod_dsf",
+      "site": "0x0307e94e",
+      "r0": 36,
+      "r1": 7
+    },
+    {
+      "mod_index": 37,
+      "mod_name": "mod_dsf",
+      "site": "0x0307e956",
+      "r0": 2,
+      "r1": 7
+    },
+    {
+      "mod_index": 38,
+      "mod_name": "overlay_38",
+      "site": "0x0307d8d0",
+      "r0": 2,
+      "r1": 7
+    },
+    {
+      "mod_index": 38,
+      "mod_name": "overlay_38",
+      "site": "0x0307dc28",
+      "r0": 2,
+      "r1": 7
+    },
+    {
+      "mod_index": 38,
+      "mod_name": "overlay_38",
+      "site": "0x0307dc96",
+      "r0": 2,
+      "r1": 7
+    },
+    {
+      "mod_index": 39,
+      "mod_name": "overlay_39",
+      "site": "0x0308b730",
+      "r0": 2,
+      "r1": 7
+    },
+    {
+      "mod_index": 39,
+      "mod_name": "overlay_39",
+      "site": "0x0308b7c0",
+      "r0": 2,
+      "r1": 7
+    },
+    {
+      "mod_index": 39,
+      "mod_name": "overlay_39",
+      "site": "0x0308b7f0",
+      "r0": 2,
+      "r1": 7
+    },
+    {
+      "mod_index": 39,
+      "mod_name": "overlay_39",
+      "site": "0x0308b80e",
+      "r0": 2,
+      "r1": 7
+    },
+    {
+      "mod_index": 39,
+      "mod_name": "overlay_39",
+      "site": "0x0308b868",
+      "r0": 2,
+      "r1": 7
+    },
+    {
+      "mod_index": 39,
+      "mod_name": "overlay_39",
+      "site": "0x0308b8b6",
+      "r0": 2,
+      "r1": 7
+    },
+    {
+      "mod_index": 39,
+      "mod_name": "overlay_39",
+      "site": "0x0308b8dc",
+      "r0": 2,
+      "r1": 7
+    },
+    {
+      "mod_index": 57,
+      "mod_name": "FmControl",
+      "site": "0x03094732",
+      "r0": null,
+      "r1": 7
+    },
+    {
+      "mod_index": 60,
+      "mod_name": "RecordControl",
+      "site": "0x030806da",
+      "r0": 61,
+      "r1": 7
+    },
+    {
+      "mod_index": 60,
+      "mod_name": "RecordControl",
+      "site": "0x030811ca",
+      "r0": 61,
+      "r1": null
+    },
+    {
+      "mod_index": 60,
+      "mod_name": "RecordControl",
+      "site": "0x030812e6",
+      "r0": 2,
+      "r1": 7
+    },
+    {
+      "mod_index": 80,
+      "mod_name": "overlay_80",
+      "site": "0x0307deb0",
+      "r0": 32,
+      "r1": 7
+    }
+  ],
+  "pairwise_overlap_count_core1": 349,
+  "callgraph_funcs_loaded": 0
+}

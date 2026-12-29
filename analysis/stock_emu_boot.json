@@ -1,0 +1,374 @@
+{
+  "schema": "hifi01-stock-emu-phase1",
+  "entry": {
+    "sp_init": "0x03004000",
+    "reset_vec": "0x030616eb"
+  },
+  "steps_executed": 15000000,
+  "stop_reason": "max_steps",
+  "pc_end": "0x03062e10",
+  "sp_end": "0x03003b04",
+  "hook_calls": {
+    "delay": 1105,
+    "fw_log": 20,
+    "sdc_wait_evt": 1,
+    "MDRead": 717,
+    "SDM_Read": 1,
+    "ModuleOverlayLoad": 5,
+    "printf": 9,
+    "WFI": 2,
+    "lcd_dma_done": 2
+  },
+  "overlay_loads": [
+    {
+      "step": 41550,
+      "mod_id": 2,
+      "flags": 7
+    },
+    {
+      "step": 52139,
+      "mod_id": 4,
+      "flags": 7
+    },
+    {
+      "step": 13509373,
+      "mod_id": 7,
+      "flags": 7
+    },
+    {
+      "step": 13786344,
+      "mod_id": 20,
+      "flags": 7
+    },
+    {
+      "step": 13804082,
+      "mod_id": 5,
+      "flags": 7
+    }
+  ],
+  "mmio_reads_top": [
+    [
+      "0x60020000",
+      1001
+    ],
+    [
+      "0x60000040",
+      802
+    ],
+    [
+      "0x60000098",
+      802
+    ],
+    [
+      "NVIC_SCB+0x100",
+      668
+    ],
+    [
+      "0x600003a0",
+      37
+    ],
+    [
+      "SARADC+0x8",
+      37
+    ],
+    [
+      "GPIO2+0x4",
+      19
+    ],
+    [
+      "SARADC+0x4",
+      18
+    ],
+    [
+      "SARADC+0x0",
+      18
+    ],
+    [
+      "NVIC_SCB+0x10",
+      14
+    ],
+    [
+      "NVIC_SCB+0xd08",
+      8
+    ],
+    [
+      "GPIO2+0x0",
+      6
+    ],
+    [
+      "GPIO0+0x50",
+      6
+    ],
+    [
+      "GPIO2+0x50",
+      6
+    ],
+    [
+      "DW_MMC+0x2c",
+      5
+    ],
+    [
+      "NVIC_SCB+0xd18",
+      4
+    ],
+    [
+      "NVIC_SCB+0xd1c",
+      4
+    ],
+    [
+      "NVIC_SCB+0xd20",
+      4
+    ],
+    [
+      "NVIC_SCB+0x400",
+      4
+    ],
+    [
+      "NVIC_SCB+0x404",
+      4
+    ],
+    [
+      "NVIC_SCB+0x408",
+      4
+    ],
+    [
+      "NVIC_SCB+0x40c",
+      4
+    ],
+    [
+      "NVIC_SCB+0x410",
+      4
+    ],
+    [
+      "NVIC_SCB+0x414",
+      4
+    ],
+    [
+      "NVIC_SCB+0x418",
+      4
+    ],
+    [
+      "NVIC_SCB+0x41c",
+      4
+    ],
+    [
+      "NVIC_SCB+0x420",
+      4
+    ],
+    [
+      "NVIC_SCB+0x424",
+      4
+    ],
+    [
+      "GPIO1+0x4",
+      4
+    ],
+    [
+      "GPIO0+0x4",
+      4
+    ]
+  ],
+  "mmio_writes_top": [
+    [
+      "NVIC_SCB+0x180",
+      731
+    ],
+    [
+      "0x6007002c",
+      58
+    ],
+    [
+      "SARADC+0x8",
+      38
+    ],
+    [
+      "CRU+0x98",
+      23
+    ],
+    [
+      "GPIO2+0x4",
+      19
+    ],
+    [
+      "0x60070028",
+      19
+    ],
+    [
+      "CRU+0x4",
+      12
+    ],
+    [
+      "WDT+0xc",
+      12
+    ],
+    [
+      "CRU+0xc4",
+      11
+    ],
+    [
+      "GRF+0x40",
+      11
+    ],
+    [
+      "NVIC_SCB+0x10",
+      10
+    ],
+    [
+      "GRF+0x0",
+      9
+    ],
+    [
+      "GRF+0x4",
+      9
+    ],
+    [
+      "GRF+0x44",
+      9
+    ],
+    [
+      "GRF+0x8",
+      8
+    ],
+    [
+      "0x60070000",
+      8
+    ],
+    [
+      "CRU+0x84",
+      7
+    ],
+    [
+      "GRF+0xc4",
+      7
+    ],
+    [
+      "GRF+0x20",
+      7
+    ],
+    [
+      "NVIC_SCB+0x100",
+      6
+    ],
+    [
+      "CRU+0x8",
+      6
+    ],
+    [
+      "GPIO2+0x0",
+      6
+    ],
+    [
+      "GRF+0x24",
+      6
+    ],
+    [
+      "CRU+0x80",
+      5
+    ],
+    [
+      "CRU+0x14",
+      5
+    ],
+    [
+      "CRU+0x18",
+      5
+    ],
+    [
+      "CRU+0x10",
+      5
+    ],
+    [
+      "GRF+0x54",
+      5
+    ],
+    [
+      "GRF+0xcc",
+      4
+    ],
+    [
+      "CRU+0xc0",
+      4
+    ]
+  ],
+  "unmapped_events": [],
+  "sram_buckets_touched": 1103,
+  "sram_buckets_total": 2560,
+  "sram_untouched_ranges_top": [
+    {
+      "start": "0x0307e800",
+      "end": "0x030a0000",
+      "size": 137216
+    },
+    {
+      "start": "0x03033300",
+      "end": "0x03050800",
+      "size": 120064
+    },
+    {
+      "start": "0x03076a00",
+      "end": "0x0307b700",
+      "size": 19712
+    },
+    {
+      "start": "0x03066500",
+      "end": "0x0306a900",
+      "size": 17408
+    },
+    {
+      "start": "0x03059f00",
+      "end": "0x0305d100",
+      "size": 12800
+    },
+    {
+      "start": "0x03000000",
+      "end": "0x03003000",
+      "size": 12288
+    },
+    {
+      "start": "0x03050900",
+      "end": "0x03051500",
+      "size": 3072
+    },
+    {
+      "start": "0x0306c700",
+      "end": "0x0306d300",
+      "size": 3072
+    },
+    {
+      "start": "0x0305e600",
+      "end": "0x0305f100",
+      "size": 2816
+    },
+    {
+      "start": "0x03061900",
+      "end": "0x03062400",
+      "size": 2816
+    },
+    {
+      "start": "0x03051a00",
+      "end": "0x03052400",
+      "size": 2560
+    },
+    {
+      "start": "0x0307c100",
+      "end": "0x0307cb00",
+      "size": 2560
+    },
+    {
+      "start": "0x03053700",
+      "end": "0x03054000",
+      "size": 2304
+    },
+    {
+      "start": "0x03055f00",
+      "end": "0x03056800",
+      "size": 2304
+    },
+    {
+      "start": "0x0305fb00",
+      "end": "0x03060400",
+      "size": 2304
+    }
+  ],
+  "uart_preview": ""
+}

@@ -1,0 +1,22 @@
+# Firmware dumps, backups, and builds (NEVER commit)
+backups/
+build/
+extracted/
+assets/
+*.bin
+*.img
+*.fw
+*.hex
+
+# Python / uv
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
